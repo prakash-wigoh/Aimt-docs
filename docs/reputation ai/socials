@@ -1,0 +1,68 @@
+# Social Overview
+
+**Social Monitoring** provides a centralized dashboard to track engagement and growth across your connected social profiles. By aggregating metrics like comments, shares, and follower trends, the tool allows you to measure your digital impact and benchmark your performance against industry averages in real-time.
+
+The tool supports both business and employee account monitoring, all from a single dashboard in the Reputation AI product.
+
+---
+
+## Why use Social Monitoring?
+
+Monitoring social activity helps you:
+
+- Engage with customers in real time  
+- Identify brand advocates and influencers  
+- Capture both positive and constructive feedback  
+- Generate new leads  
+- Understand what content drives engagement  
+
+You can also monitor **employee social activity** to help ensure shared messaging and brand alignment across platforms.
+
+---
+
+## What's included?
+
+- **__Activity tracking__** on connected Facebook and X (formerly Twitter) accounts  
+- **__Historical engagement trends__**, including follower counts and post interactions  
+- **__Side-by-side comparison__** with industry averages via Social Analytics  
+- **__Monitoring of individual employee X accounts__** for business-related content  
+- **__Notifications__** when social account connections expire  
+
+---
+
+## How to Get Started?
+
+1. Go to **__Reputation AI > Settings > Connect Accounts__**.  
+2. Click the **__+__** icon in the top-right corner of the account you want to connect.  
+3. Authenticate your account through the redirected platform page.  
+4. Once connected, Social Monitoring will begin tracking data automatically.
+
+---
+
+## How to Monitor Social and Employee Activity?
+
+### Monitor Business Accounts
+- View Facebook and X activity over time.  
+- Track likes, followers, and post interactions.  
+- Access visual data under **__Reputation AI > Analytics > Social__**.
+
+---
+
+### Monitor Employee X Accounts
+- View employee activity in one place.  
+- Track recent posts and shares.  
+- Monitor for content that may impact your business.
+
+---
+
+## Expired Social Account Notifications
+
+If a connected social profile's token expires, a notification appears near the top of the page. You can choose to:
+
+- **Re-authorize the account**  
+- **Remove the expired profile**
+
+> **Warning:**  
+> An expired token means the platform can no longer access the profile's data. Most social platforms automatically expire tokens every 90 days for security.
+
+To restore functionality, re-authorize the social profile. Without a valid token, recent activity will not appear in your dashboard.
